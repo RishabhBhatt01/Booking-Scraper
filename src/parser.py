@@ -1,6 +1,18 @@
 from bs4 import BeautifulSoup
 
+
 def get_room_names(html):
-  soup = BeautifulSoup(html, "lxml")
-  links = soup.select("a.hprt-roomtype-link")
-  return [link.get_text(strip=True) for link in links]
+    soup = BeautifulSoup(html, "lxml")
+    links = soup.select("a.hprt-roomtype-link")
+    return [link.get_text(strip=True) for link in links]
+
+
+    for row in soup.select("tr.js-rt-block-row"):
+        link = row.select_one("a.hprt-roomtype-link")
+        scarcity = row.select_one("span.only_x_left")
+        scarcity_text = scarcity.get_text(strip=True) if scarcity else None
+        rooms.append({
+            "room_id": link.get("data-room-id"),
+            "name": link.get_text(strip=True),
+            "scarcity_text": scarcity_text,
+        })
