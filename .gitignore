@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# real outputs and logs (the sample ones go in sample_output/)
+output/
+logs/
+*.log
+
+# credentials, never commit
+.env
