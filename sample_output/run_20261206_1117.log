@@ -1,0 +1,3 @@
+2026-12-06 11:17:20,179 INFO 2026-12-07: 5 row(s), status=ok
+2026-12-06 11:17:25,224 INFO 2026-12-08: 6 row(s), status=ok
+2026-12-06 11:17:25,225 INFO Wrote 11 rows to output/zostel_inventory_20261206_1117.csv

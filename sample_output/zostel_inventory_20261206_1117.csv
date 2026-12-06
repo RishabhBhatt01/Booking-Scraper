@@ -1,0 +1,12 @@
+scrape_timestamp,checkin_date,checkout_date,room_category,rooms_available,availability_source,min_price_inr,status,room_type_id,scarcity_message,is_capped,rate_plan_count,error_detail
+2026-12-06T11:17:14+05:30,2026-12-07,2026-12-08,Deluxe Double Room with Balcony,2,scarcity_message,4179.00,ok,1326731301,We have 2 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-07,2026-12-08,Deluxe Quadruple Room,2,scarcity_message,6599.00,ok,1326731302,We have 2 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-07,2026-12-08,Bed in 4-Bed Mixed Dormitory Room,8,room_selector,989.00,ok,1326731306,,False,1,
+2026-12-06T11:17:14+05:30,2026-12-07,2026-12-08,Bed in 4-Bed Dormitory Room,4,scarcity_message,879.00,ok,1326731307,We have 4 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-07,2026-12-08,Bed in 6-Bed Mixed Dormitory Room,10,room_selector,879.00,ok,1326731304,,True,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Deluxe Double Room with Balcony,1,scarcity_message,4179.00,ok,1326731301,We have 1 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Double or Twin Room with Balcony,1,scarcity_message,4179.00,ok,1326731303,We have 1 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Deluxe Quadruple Room,2,scarcity_message,6599.00,ok,1326731302,We have 2 left,False,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Bed in 4-Bed Mixed Dormitory Room,8,room_selector,989.00,ok,1326731306,,False,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Bed in 6-Bed Mixed Dormitory Room,10,room_selector,879.00,ok,1326731304,,True,1,
+2026-12-06T11:17:14+05:30,2026-12-08,2026-12-09,Bed in 4-Bed Dormitory Room,3,scarcity_message,879.00,ok,1326731307,We have 3 left,False,1,
