@@ -1,0 +1,11 @@
+hotel_slug: zostel-rishikesh-tapovan
+language: en-gb
+currency: INR
+adults: 2
+rooms: 1
+nights: 1
+days_ahead: 31
+delay_seconds: 3
+max_retries: 3
+output_dir: output
+log_dir: logs
